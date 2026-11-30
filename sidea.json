@@ -1,19 +1,19 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ericonyourphone/sidea/releases/download/v0.1.0/sidea_0.1.0_windows_amd64.zip",
+            "url": "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_windows_amd64.zip",
             "bin": [
                 "sidea.exe"
             ],
-            "hash": "b1200bdb321a7c046f723bb935baf0e7c7324bbdeb9ff809716233da09b8dd3e"
+            "hash": "d018a04536f2f19d6979dd270c7ae96e2b6db7cae96fcf29b9cdc6e7ba4ff907"
         },
         "arm64": {
-            "url": "https://github.com/ericonyourphone/sidea/releases/download/v0.1.0/sidea_0.1.0_windows_arm64.zip",
+            "url": "https://github.com/ericonyourphone/sidea/releases/download/v0.1.1/sidea_0.1.1_windows_arm64.zip",
             "bin": [
                 "sidea.exe"
             ],
-            "hash": "ff516799fd5b4c3b8025a4a1fe7665b768e7c5a1360e7463944c85cd32dbff3c"
+            "hash": "6e671c09411c8c79d86bafb57e79f90ad39a00a5bd6cc4a8fa4e6cc51d8e37f4"
         }
     },
     "homepage": "https://github.com/ericonyourphone/sidea",
